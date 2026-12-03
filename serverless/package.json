@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "@twilio/runtime-handler": "2.0.0",
-    "twilio": "^3.56",
+    "twilio": "^4.0.0",
     "twilio-flex-token-validator": "^1.5.8"
   },
   "devDependencies": {
